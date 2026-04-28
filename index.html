@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fundamentos de la nómina</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#F5F7FA;color:#1A1A1A;padding:20px}
+h2{font-size:18px;font-weight:700;color:#1C3557;margin-bottom:12px;padding-bottom:8px;border-bottom:3px solid #1A6672}
+h3{font-size:14px;font-weight:700;color:#1A6672;margin:16px 0 8px;text-transform:uppercase;letter-spacing:.04em}
+p{font-size:13px;color:#333;line-height:1.6;margin-bottom:10px}
+.section{background:#fff;border:1px solid #D8E4EF;border-radius:10px;padding:18px;margin-bottom:14px}
+.nomina-schema{display:grid;grid-template-columns:1fr;gap:8px;margin:12px 0}
+.nom-bloque{border-radius:8px;padding:12px 14px}
+.nom-bloque.enc{background:#1C3557;color:#fff}
+.nom-bloque.dev{background:#E6F1FB;border:1px solid #85B7EB}
+.nom-bloque.ded{background:#FCEBEB;border:1px solid #F09595}
+.nom-bloque.liq{background:#EAF7EF;border:2px solid #2D8653}
+.nom-title{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.nom-bloque.enc .nom-title{color:rgba(255,255,255,.8)}
+.nom-bloque.dev .nom-title{color:#0C447C}
+.nom-bloque.ded .nom-title{color:#791F1F}
+.nom-bloque.liq .nom-title{color:#1B5E35}
+.nom-items{display:flex;flex-wrap:wrap;gap:6px}
+.nom-item{font-size:12px;padding:3px 10px;border-radius:20px}
+.nom-bloque.enc .nom-item{background:rgba(255,255,255,.2);color:#fff}
+.nom-bloque.dev .nom-item{background:#fff;color:#0C447C;border:1px solid #B5D4F4}
+.nom-bloque.ded .nom-item{background:#fff;color:#791F1F;border:1px solid #F7C1C1}
+.nom-bloque.liq .nom-item{background:#fff;color:#1B5E35;border:1px solid #A8DDB8;font-size:14px;font-weight:700}
+.formula{background:#1C3557;color:#fff;border-radius:8px;padding:12px 16px;text-align:center;font-size:14px;font-weight:700;margin:12px 0;letter-spacing:.02em}
+.glosario{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.glos-item{background:#F5F7FA;border-radius:6px;padding:10px 12px;border-left:3px solid #1A6672}
+.glos-t{font-size:12px;font-weight:700;color:#1C3557;margin-bottom:4px}
+.glos-d{font-size:12px;color:#555;line-height:1.4}
+.recurso-ia{background:#FFF8EE;border:1px solid #F5D87A;border-radius:8px;padding:12px 14px;margin-top:14px;font-size:12px;color:#7A5C00}
+.reflexion{background:#EEEDFE;border:1px solid #AFA9EC;border-radius:8px;padding:14px 16px;margin-top:14px}
+.ref-t{font-size:13px;font-weight:700;color:#3C3489;margin-bottom:6px}
+.ref-q{font-size:13px;color:#26215C;font-style:italic}
+@media(max-width:500px){.glosario{grid-template-columns:1fr}}
+</style></head>
+<body>
+
+<div class="section">
+  <h2>¿Qué es una nómina?</h2>
+  <p>La nómina o recibo de salarios es el documento que acredita el pago de las retribuciones al trabajador. Es obligatorio por ley (art. 29 ET) y debe entregarse al trabajador en el momento del abono. Más allá de un simple comprobante de pago, la nómina refleja la aplicación de la normativa laboral y fiscal vigente: convenio colectivo, tablas de cotización de la Seguridad Social y tablas de retención del IRPF.</p>
+</div>
+
+<div class="section">
+  <h2>Estructura del recibo salarial</h2>
+  <p>Toda nómina española sigue la misma estructura en cuatro bloques:</p>
+  <div class="nomina-schema">
+    <div class="nom-bloque enc">
+      <div class="nom-title">Encabezado</div>
+      <div class="nom-items">
+        <span class="nom-item">Datos empresa</span>
+        <span class="nom-item">Datos trabajador</span>
+        <span class="nom-item">Período de liquidación</span>
+        <span class="nom-item">Grupo cotización</span>
+      </div>
+    </div>
+    <div class="nom-bloque dev">
+      <div class="nom-title">Devengos (percepciones)</div>
+      <div class="nom-items">
+        <span class="nom-item">Salario base</span>
+        <span class="nom-item">Plus convenio</span>
+        <span class="nom-item">Antigüedad</span>
+        <span class="nom-item">Horas extra</span>
+        <span class="nom-item">Complemento IT</span>
+        <span class="nom-item">Otros pluses</span>
+      </div>
+    </div>
+    <div class="nom-bloque ded">
+      <div class="nom-title">Deducciones</div>
+      <div class="nom-items">
+        <span class="nom-item">SS trabajador (6,35 %)</span>
+        <span class="nom-item">Retención IRPF</span>
+        <span class="nom-item">Otras deducciones</span>
+      </div>
+    </div>
+    <div class="nom-bloque liq">
+      <div class="nom-title">Resultado</div>
+      <div class="nom-items">
+        <span class="nom-item">Líquido a percibir (NETO)</span>
+      </div>
+    </div>
+  </div>
+  <div class="formula">LÍQUIDO A PERCIBIR = Total devengos − Total deducciones</div>
+</div>
+
+<div class="section">
+  <h2>Glosario de conceptos clave</h2>
+  <div class="glosario">
+    <div class="glos-item"><div class="glos-t">Devengos</div><div class="glos-d">Todo lo que la empresa debe pagar al trabajador: salario base + complementos + horas extra.</div></div>
+    <div class="glos-item"><div class="glos-t">Deducciones</div><div class="glos-d">Lo que se descuenta al trabajador: cotización SS a su cargo + retención IRPF.</div></div>
+    <div class="glos-item"><div class="glos-t">Base de cotización</div><div class="glos-d">Suma de retribuciones del mes + parte proporcional de pagas extras. Determina la cuota de SS.</div></div>
+    <div class="glos-item"><div class="glos-t">Retención IRPF</div><div class="glos-d">Porcentaje que la empresa retiene a cuenta del IRPF anual del trabajador. Se aplica sobre el total de devengos.</div></div>
+    <div class="glos-item"><div class="glos-t">Cuota empresarial SS</div><div class="glos-d">La parte que paga la empresa a la SS (~30 %). NO aparece en la nómina del trabajador.</div></div>
+    <div class="glos-item"><div class="glos-t">Complemento IT</div><div class="glos-d">Lo que la empresa abona al trabajador durante los días 4-15 de baja. Aparece como devengo en la nómina.</div></div>
+  </div>
+</div>
+
+<div class="recurso-ia">
+  <strong>Recurso IA 1 — Infografía «Anatomía de una nómina»</strong><br>
+  [Insertar aquí la infografía generada con Canva IA / Adobe Firefly que muestra visualmente la estructura completa del recibo salarial con código de colores y referencias normativas]
+</div>
+
+<div class="reflexion">
+  <div class="ref-t">Pregunta de reflexión — antes de continuar</div>
+  <div class="ref-q">¿Qué diferencia hay entre el salario bruto y el líquido a percibir? ¿Por qué no cobras todo lo que pone en tu contrato?</div>
+  <p style="font-size:12px;color:#555;margin-top:8px;margin-bottom:0">Reflexiona sobre esta pregunta antes de pasar al siguiente bloque. En el simulador tendrás que aplicar exactamente esta diferencia.</p>
+</div>
+
+</body></html>
